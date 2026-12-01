@@ -26,10 +26,15 @@ class Student implements Comparable<Student> {
     //         return 0;
     //     }
     // }
+    // @Override
+    // public int compareTo(Student obj) {
+    //     //shortcut way
+    //     return this.roll - obj.roll;
+    // }
     @Override
     public int compareTo(Student obj) {
-        //shortcut way
-        return this.roll - obj.roll;
+        // sorting in descending order
+        return obj.roll - this.roll;
     }
 
 }
