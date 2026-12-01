@@ -8,9 +8,9 @@ class Main {
         ArrayList<Student> studentList = new ArrayList<>();
 
         Student s1 = new Student(11, "Nithin", 94.5);
-        Student s2 = new Student(13, "Abhi", 85.5);
-        Student s3 = new Student(14, "Bittu", 92.5);
-        Student s4 = new Student(12, "Sindhu", 92.5);
+        Student s2 = new Student(13, "Sindhu", 85.5);
+        Student s3 = new Student(13, "Bittu", 92.5);
+        Student s4 = new Student(13, "Abhi", 92.5);
         Student s5 = new Student(15, "Arjun", 80.5);
 
         studentList.add(s1);
