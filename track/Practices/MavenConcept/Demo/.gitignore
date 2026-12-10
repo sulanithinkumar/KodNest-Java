@@ -1,0 +1,36 @@
+
+# Maven build directory
+target/
+
+# Java compiled files
+*.class
+
+# Log files
+*.log
+
+# Eclipse IDE files
+.metadata/
+.project
+.classpath
+.settings/
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+
+# Visual Studio Code
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+
+# Environment and sensitive configuration
+.env
+.env.*
+!.env.example
