@@ -7,7 +7,7 @@ class Main {
         PrintingNum printNum = new PrintingNum();
         PrintingChar printChar = new PrintingChar();
 
-        add.start();;
+        add.start();
         printNum.start();
         printChar.start();
     }
