@@ -28,8 +28,10 @@ class Main2 {
         System.out.println(al.indexOf(30));
         System.out.println(al.lastIndexOf(30));
 
-        // System.out.println(al.addFirst(5));
-        // System.out.println(al.addLast(60));
+        al.addFirst(5);
+        System.out.println(al);
+        al.addLast(60);
+        System.out.println(al);
         al.remove(4);
         System.out.println(al);
 
@@ -44,7 +46,7 @@ class Main2 {
 
         System.out.println(al.size());
 
-        ArrayList al2 = new ArrayList<>();
+        ArrayList<Object> al2 = new ArrayList<>();
 
         al2.add(999);
         al2.add(888);

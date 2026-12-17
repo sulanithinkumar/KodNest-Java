@@ -1,3 +1,8 @@
 *.class
 .vscode/
 bin/
+/.metadata/
+
+.classpath
+.project
+.settings/
