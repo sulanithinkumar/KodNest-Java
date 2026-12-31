@@ -45,6 +45,31 @@ class Book {
 	public String toString() {
 		return bookId + " " + bookName + " " + author + " " + publisher + " " + price;
 	}
+
+
+	void setBookId(int bookId) {
+		this.bookId = bookId;
+	}
+
+
+	void setBookName(String bookName) {
+		this.bookName = bookName;
+	}
+
+
+	void setAuthor(String author) {
+		this.author = author;
+	}
+
+
+	void setPublisher(String publisher) {
+		this.publisher = publisher;
+	}
+
+
+	void setPrice(double price) {
+		this.price = price;
+	}
 	
 	
 }
